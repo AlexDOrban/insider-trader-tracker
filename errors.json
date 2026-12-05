@@ -9,6 +9,6 @@
   },
   "senate": {
     "alerted": true,
-    "consecutive_failures": 302
+    "consecutive_failures": 303
   }
 }

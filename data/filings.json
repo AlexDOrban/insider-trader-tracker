@@ -1,21 +1,5 @@
 [
   {
-    "id": "form4:0000947871-26-000909:0",
-    "source": "form4",
-    "filed_at": "2026-09-29T14:04:36-04:00",
-    "person": "Ueda Tatsuro",
-    "person_role": "Operating Officer",
-    "ticker": "TM",
-    "company": "TOYOTA MOTOR CORP/",
-    "action": "BUY",
-    "shares": 109.0,
-    "price_per_share": 19.16,
-    "value_low": null,
-    "value_high": null,
-    "value_exact": 2088.44,
-    "raw_url": "https://www.sec.gov/Archives/edgar/data/2119451/000094787126000909/0000947871-26-000909-index.htm"
-  },
-  {
     "id": "form4:0001628280-26-063879:0",
     "source": "form4",
     "filed_at": "2026-09-29T20:58:44-04:00",
@@ -25934,5 +25918,53 @@
     "value_high": null,
     "value_exact": null,
     "raw_url": "https://www.sec.gov/Archives/edgar/data/2087398/000110465926141084/0001104659-26-141084-index.htm"
+  },
+  {
+    "id": "house:20038077:0",
+    "source": "house",
+    "filed_at": "2026-12-28T00:00:00+00:00",
+    "person": "Suzan K. DelBene",
+    "person_role": "Representative",
+    "ticker": null,
+    "company": "",
+    "action": "BUY",
+    "shares": null,
+    "price_per_share": null,
+    "value_low": null,
+    "value_high": null,
+    "value_exact": null,
+    "raw_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
+  },
+  {
+    "id": "house:20038113:0",
+    "source": "house",
+    "filed_at": "2026-12-28T00:00:00+00:00",
+    "person": "David J. Taylor",
+    "person_role": "Representative",
+    "ticker": null,
+    "company": "",
+    "action": "BUY",
+    "shares": null,
+    "price_per_share": null,
+    "value_low": null,
+    "value_high": null,
+    "value_exact": null,
+    "raw_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+  },
+  {
+    "id": "form4:0001813364-26-000006:0",
+    "source": "form4",
+    "filed_at": "2026-12-29T14:57:22-05:00",
+    "person": "Hulett Jennifer",
+    "person_role": "EVP and Chief People Officer",
+    "ticker": "GPC",
+    "company": "GENUINE PARTS CO",
+    "action": "SELL",
+    "shares": 2420.0,
+    "price_per_share": 119.08,
+    "value_low": null,
+    "value_high": null,
+    "value_exact": 288173.6,
+    "raw_url": "https://www.sec.gov/Archives/edgar/data/1813364/000181336426000006/0001813364-26-000006-index.htm"
   }
 ]

@@ -5,10 +5,10 @@
   },
   "house": {
     "alerted": false,
-    "consecutive_failures": 0
+    "consecutive_failures": 1
   },
   "senate": {
     "alerted": true,
-    "consecutive_failures": 340
+    "consecutive_failures": 341
   }
 }

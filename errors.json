@@ -4,11 +4,11 @@
     "consecutive_failures": 0
   },
   "house": {
-    "alerted": false,
-    "consecutive_failures": 2
+    "alerted": true,
+    "consecutive_failures": 3
   },
   "senate": {
     "alerted": true,
-    "consecutive_failures": 342
+    "consecutive_failures": 343
   }
 }
